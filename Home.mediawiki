@@ -150,12 +150,12 @@ Fibb Sequence to User input
  Notices Your Input
  Notices Your Curr
  Boop The User For Input
- 1 Pounces On Prev1
- 0 Pounces On Prev2
+ 0 Pounces On Prev1
+ 1 Pounces On Prev2
+ 0 Pounces On Curr
  *Starts Roleplaying*
- Howl Prev2
+ Howl Curr
  Curr Inflates By Prev2
- Curr Inflates By Prev1
  Prev1 Pounces On Prev2
  Curr Pounces On Prev1
  Input Pays 1
