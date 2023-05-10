@@ -14,7 +14,7 @@ Parameters in [brackets] are required, and (parenthesis) are optional.
 |-
 | And Leashes It || Sets the variable to be local
 |-
-| [Var 1] Pounces On [Var 2] || Sets the value of [Var 2] to [Var 1]
+| [Var1] Pounces On [Var2] || Sets the value of [Var2] to [Var1]
 |-
 | [Var] Gets Canceled || Clears [Var]
 |-
@@ -28,7 +28,7 @@ Parameters in [brackets] are required, and (parenthesis) are optional.
 |-
 | Howl [Var] || Prints [Var]
 |-
-| Awoo [Var 1] (At [Var 2]) || Prints char if [Var] is an int; Sends the result to [Var 2] instead of printing
+| Awoo [Var1] (At [Var2]) || Prints char if [Var] is an int; Sends the result to [Var2] instead of printing
 |-
 | Muzzles || Starts a comment line
 |-
@@ -48,19 +48,19 @@ Parameters in [brackets] are required, and (parenthesis) are optional.
 |-
 | Boop The User For [Var] || Waits for console input and sets it to [Var]
 |-
-| [Var 1] Inflates By [Var 2] || Add [Var 2] to [Var 1]
+| [Var1] Inflates By [Var2] || Add [Var2] to [Var1]
 |-
-| [Var 1] Pays [Var 2] || Subtract [Var 2] from [Var 1]
+| [Var1] Pays [Var2] || Subtract [Var2] from [Var1]
 |-
-| [Var 1] Breeds By [Var 2] || Multiples [Var 1] by [Var 2]
+| [Var1] Breeds By [Var2] || Multiples [Var1] by [Var2]
 |-
-| [Var 1] Baps [Var 2] || Divides [Var 2] by [Var 1]
+| [Var1] Baps [Var2] || Divides [Var2] by [Var1]
 |-
-| [Var 1] Deflates By [Var 2] || Modulus [Var 1] by [Var 2]
+| [Var1] Deflates By [Var2] || Modulus [Var1] by [Var2]
 |-
-| [Var 1] Gets Vored By [Var 2]|| Sets [Var 1] to log base [Var 2] of [Var 1]
+| [Var1] Gets Vored By [Var2]|| Sets [Var1] to log base [Var2] of [Var1]
 |-
-| [Var 1] Hyper-Inflates By [Var 2] || Raises [Var 1] to the power of [Var 2]
+| [Var1] Hyper-Inflates By [Var2] || Raises [Var1] to the power of [Var2]
 |-
 | [Var] Transforms Into [Type] || Changes the type of [Var] to [Type]
 |-
@@ -68,9 +68,9 @@ Parameters in [brackets] are required, and (parenthesis) are optional.
 |-
 | Is [Var] In [Furpile]? || Returns 0 if [Var] is in [Furpile]
 |-
-| Escort [Var 1] To [Var 2] From [List/Furpile] || Removes [{Furpile member/List index}] from [List/Furpile] and assigns it to [Var 2]
+| Escort [Var1] To [Var2] From [List/Furpile] || Removes [{Furpile member/List index}] from [List/Furpile] and assigns it to [Var2]
 |-
-| Measure [Var 1]'s Tail Length To [Var 2] || Assigns the length of [Var 1] to [Var 2]
+| Measure [Var1]'s Tail Length To [Var2] || Assigns the length of [Var1] to [Var2]
 |-
 |}
 
