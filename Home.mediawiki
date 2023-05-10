@@ -18,9 +18,9 @@ Parameters in [brackets] are required, and (parenthesis) are optional.
 |-
 | [Var] Gets Canceled || Clears [Var]
 |-
-| *Starts Roleplaying* || Start of loop
+| \*Starts Roleplaying* || Start of loop
 |-
-| *Stops Roleplaying Because Of [Var]* || End of loop; Exits if [Var] is less than 0
+| \*Stops Roleplaying Because Of [Var]* || End of loop; Exits if [Var] is less than 0
 |-
 | [Cond] Nuzzles [Var] || If [Cond] doesn't returns 0, Jump to Marking [Var] if its a string, Jump [Var] lines down if its an int
 |-
@@ -166,5 +166,3 @@ Fibb Sequence to User input
 '''Furpiles''' is a lists that are Unordered, Unchangeable, and No duplicates<br>
 
 Labels are referred to as '''Markings''', sometimes as '''Marks'''
-[[Category:Joke_languages]]
-[[Category:2022]] [[Category:Languages]] [[Category:Thematic]] [[Category:Unimplemented]]
